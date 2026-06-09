@@ -136,3 +136,4 @@ All AI features use **Groq's LLaMA 3.1-8b-instant** model for fast inference.
 ## 👤 Author
 
 **Sashriya** — [github.com/Sashriya](https://github.com/Sashriya)
+**Shakthivishwa** — [github.com/SHAKTHImsv](https://github.com/SHAKTHImsv)
